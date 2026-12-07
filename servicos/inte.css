@@ -1,0 +1,225 @@
+
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+
+    min-height: 100vh;
+    margin: 0;
+}
+
+
+h1 {
+    color: #333;
+    margin-bottom: 25px;
+}
+
+
+#pesquisa {
+    width: 350px;
+    padding: 15px 20px;
+
+    border: 1px solid #ccc;
+    border-radius: 30px;
+
+    font-size: 16px;
+    outline: none;
+
+    box-sizing: border-box;
+}
+
+
+.lupa {
+    font-size: 25px;
+    color: #777;
+    margin-right: 10px;
+}
+
+
+#pesquisa:focus {
+    border-color: #4285f4;
+    box-shadow: 0 0 5px #4285f4;
+}
+
+
+#resultados {
+    width: 350px;
+    margin-top: 10px;
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.item {
+    padding: 12px 15px;
+    cursor: pointer;
+    border-bottom: 1px solid #eee;
+
+    pointer-events: auto;
+    position: relative;
+    z-index: 10;
+}
+
+.item:hover {
+    background-color: #ddd;
+}
+
+
+.sobre {
+    max-width: 700px;
+    margin: 20px auto 10px;
+    padding: 25px;
+    text-align: center;
+}
+
+.sobre h2 {
+    color: #000000;
+    font-size: 26px;
+}
+
+.sobre p {
+    color: #000000;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    margin-top: 50px;
+    background: #ff0000;
+    color: white;
+    font-size: 14px;
+}
+
+.botao-cadastro {
+    margin-top: 20px;
+    padding: 12px 25px;
+    background: #4285f4;
+    color: white;
+    text-decoration: none;
+    border-radius: 30px;
+    font-size: 15px;
+}
+
+.botao-cadastro:hover {
+    background: #2f6fd8;
+}
+
+
+/* EMPREGOS EM DESTAQUE */
+
+.empregos-destaque {
+    margin: 30px auto;
+    padding: 20px;
+    max-width: 1100px;
+}
+
+.empregos-destaque h2 {
+    font-size: 28px;
+    margin-bottom: 5px;
+}
+
+.subtitulo {
+    color: #777;
+    margin-bottom: 20px;
+}
+
+.carrossel {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.lista-vagas {
+    display: flex;
+    gap: 20px;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+    padding: 10px 5px;
+}
+
+.lista-vagas::-webkit-scrollbar {
+    display: none;
+}
+
+.card-vaga {
+    min-width: 220px;
+    background: white;
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.12);
+    border: 1px solid #eee;
+    transition: 0.3s;
+}
+
+.card-vaga:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 18px rgba(0,0,0,0.18);
+}
+
+.card-vaga h3 {
+    font-size: 22px;
+    margin-top: 15px;
+}
+
+.card-vaga h4 {
+    color: #26965a;
+    font-size: 20px;
+}
+
+.card-vaga p {
+    color: #555;
+}
+
+.etiqueta {
+    background: #fff0d5;
+    color: #a66b00;
+    padding: 6px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+}
+
+.card-vaga button {
+    background: #26965a;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    width: 100%;
+    margin-top: 10px;
+}
+
+.card-vaga button:hover {
+    background: #197744;
+}
+
+.seta {
+    background: #26965a;
+    color: white;
+    border: none;
+    border-radius: 50%;
+    min-width: 38px;
+    height: 38px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+@media (max-width: 600px) {
+    .empregos-destaque {
+        padding: 10px;
+    }
+
+    .card-vaga {
+        min-width: 190px;
+    }
+}
