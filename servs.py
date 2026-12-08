@@ -4,7 +4,7 @@ app = Flask(__name__, template_folder="servicos", static_folder="STATIC")
 
 @app.route("/")
 def inicio():
-    return render_template("bet.html")
+    return render_template("inte.html")
 
 if __name__ == "__main__":
     app.run(host="0.0.0.0", port=5500)
